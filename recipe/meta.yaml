@@ -3,7 +3,7 @@
 
 package:
   name: r-odbc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7efbb3f58d00f745153e7d235427939ef0e3e7430433e484187ddba756b109ec
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
